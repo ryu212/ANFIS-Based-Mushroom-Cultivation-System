@@ -1,0 +1,10 @@
+idf_component_register(SRCS "supply_calculation.c"
+                            "Driver/INA219.c"
+                            "Driver/mqtt.c"
+                            "Driver/wifi.c"
+                            "Task/app_tasks.c"
+                       INCLUDE_DIRS "." 
+                                    "Driver" 
+                                    "Security"
+                                    "Task"
+                       EMBED_TXTFILES "Security/CA.pem")
